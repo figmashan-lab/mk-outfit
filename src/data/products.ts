@@ -1,4 +1,7 @@
 import { Product, ProductColor } from '../types';
+import crewneckTshirtImg from '../assets/images/product_crewneck_tshirt_1793952578710.jpg';
+import poloShirtImg from '../assets/images/product_polo_shirt_1793952576536.jpg';
+import cottonGanjiImg from '../assets/images/product_cotton_ganji_1793952578036.jpg';
 
 export const COMMON_COLORS: Record<string, ProductColor> = {
   black: { id: 'black', nameBn: 'কালো', nameEn: 'Black', hex: '#18181b', isDark: true },
@@ -22,7 +25,7 @@ export const PRODUCTS: Product[] = [
     originalPrice: 500,
     gsm: 190,
     fabricBn: '১০০% পিউর কটন',
-    image: '/src/assets/images/product_crewneck_tshirt_1793952578710.jpg',
+    image: crewneckTshirtImg,
     colors: [
       COMMON_COLORS.black,
       COMMON_COLORS.white,
@@ -47,7 +50,7 @@ export const PRODUCTS: Product[] = [
     originalPrice: 750,
     gsm: 220,
     fabricBn: '১০০% ডাবল পাইক ম্যাটি কটন',
-    image: '/src/assets/images/product_polo_shirt_1793952576536.jpg',
+    image: poloShirtImg,
     colors: [
       COMMON_COLORS.navy,
       COMMON_COLORS.black,
@@ -72,7 +75,7 @@ export const PRODUCTS: Product[] = [
     originalPrice: 260,
     gsm: 160,
     fabricBn: '১০০% কম্বড রিঙ্গস্পান কটন',
-    image: '/src/assets/images/product_cotton_ganji_1793952578036.jpg',
+    image: cottonGanjiImg,
     colors: [
       COMMON_COLORS.white,
       COMMON_COLORS.heatherGrey,
@@ -96,7 +99,7 @@ export const PRODUCTS: Product[] = [
     originalPrice: 590,
     gsm: 210,
     fabricBn: '১০০% হেভি কটন নিট',
-    image: '/src/assets/images/product_crewneck_tshirt_1793952578710.jpg',
+    image: crewneckTshirtImg,
     colors: [
       COMMON_COLORS.charcoal,
       COMMON_COLORS.black,
@@ -120,7 +123,7 @@ export const PRODUCTS: Product[] = [
     originalPrice: 820,
     gsm: 230,
     fabricBn: '১০০% ডাবল পাইক ম্যাটি কটন',
-    image: '/src/assets/images/product_polo_shirt_1793952576536.jpg',
+    image: poloShirtImg,
     colors: [
       COMMON_COLORS.black,
       COMMON_COLORS.navy,
@@ -144,7 +147,7 @@ export const PRODUCTS: Product[] = [
     originalPrice: 290,
     gsm: 175,
     fabricBn: '৯৫% সুতি + ৫% স্প্যানডেক্স রিব',
-    image: '/src/assets/images/product_cotton_ganji_1793952578036.jpg',
+    image: cottonGanjiImg,
     colors: [
       COMMON_COLORS.black,
       COMMON_COLORS.heatherGrey,

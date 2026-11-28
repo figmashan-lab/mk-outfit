@@ -1,6 +1,7 @@
 import React from 'react';
 import { ArrowDown, ShieldCheck, Truck, RefreshCw, PhoneCall } from 'lucide-react';
 import { HOTLINE_NUMBER } from '../data/products';
+import heroApparelImg from '../assets/images/hero_apparel_collection_1793952576639.jpg';
 
 interface HeroProps {
   onScrollToCatalog: () => void;
@@ -96,7 +97,7 @@ export const Hero: React.FC<HeroProps> = ({
           <div className="lg:col-span-5">
             <div className="rounded-2xl overflow-hidden border border-stone-800 shadow-xl bg-stone-800">
               <img
-                src="/src/assets/images/hero_apparel_collection_1793952576639.jpg"
+                src={heroApparelImg}
                 alt="MKOutfit টি-শার্ট ও পোলো শার্ট"
                 className="w-full h-72 sm:h-84 md:h-96 object-cover object-center"
                 referrerPolicy="no-referrer"
